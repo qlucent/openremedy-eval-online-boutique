@@ -41,4 +41,6 @@ WORKDIR /app
 COPY --from=builder /app/build/install/hipstershop .
 
 EXPOSE 9555
+RUN addgroup --system appgroup && adduser --system --ingroup appgroup appuser || true
+USER appuser
 ENTRYPOINT ["/app/bin/AdService"]
