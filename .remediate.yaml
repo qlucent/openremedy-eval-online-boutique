@@ -1,0 +1,2 @@
+build_command: "python3 -c 'import yaml; list(yaml.safe_load_all(open(\"release/kubernetes-manifests.yaml\")))'"
+test_command: "python3 -c 'import yaml; list(yaml.safe_load_all(open(\"release/kubernetes-manifests.yaml\")))'"
