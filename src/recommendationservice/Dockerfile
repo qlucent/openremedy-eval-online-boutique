@@ -49,4 +49,6 @@ COPY . .
 ENV PORT="8080"
 EXPOSE 8080
 
+RUN addgroup --system appgroup && adduser --system --ingroup appgroup appuser || true
+USER appuser
 ENTRYPOINT ["python", "recommendation_server.py"]
