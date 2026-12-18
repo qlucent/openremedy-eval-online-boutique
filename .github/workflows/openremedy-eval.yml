@@ -35,7 +35,7 @@ jobs:
       - name: Install OpenRemedy v1.5.0, Checkov & Semgrep
         run: |
           python -m pip install --upgrade pip
-          python -m pip install "git+https://github.com/qlucent/openremedy.git@v1.5.0" checkov semgrep
+          python -m pip install "git+https://github.com/qlucent/openremedy.git@main" checkov semgrep
 
       - name: Install Trivy
         run: |
